@@ -5,7 +5,7 @@
 **Presença digital que trabalha pelo seu negócio.**
 
 <p align="center">
-  <a href="https://eliastechnology.vercel.app/">
+  <a href="https://eliastechnology.com/">
     <img src="https://img.shields.io/badge/Website-Elias%20Technology-black?style=for-the-badge" alt="Website">
   </a>
   <img src="https://img.shields.io/badge/Next.js-16.3.0-black?style=for-the-badge&logo=next.js" alt="Next.js">
@@ -325,7 +325,7 @@ A aplicação está disponível online por meio da Vercel.
 
 **Website oficial:**
 
-https://eliastechnology.vercel.app/
+https://eliastechnology.com/
 
 ---
 
