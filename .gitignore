@@ -1,0 +1,32 @@
+
+# Arquivos internos do v0
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+
+# Vercel
+.vercel/
+
+# Variáveis de ambiente e informações confidenciais
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Arquivos gerados pelo Next.js
+.next/
+.next-build/
+out/
+
+# Arquivos do sistema
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
