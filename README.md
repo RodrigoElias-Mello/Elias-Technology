@@ -325,7 +325,7 @@ A aplicação está disponível online por meio da Vercel.
 
 **Website oficial:**
 
-https://eliastechnology.vercel.app/
+https://eliastechnology.com/
 
 ---
 
