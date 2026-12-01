@@ -1,6 +1,6 @@
 import type { Lang } from "@/lib/i18n"
 
-export const SITE_URL = "https://www.eliastechnology.com"
+export const SITE_URL = "https://eliastechnology.com.br"
 
 export const LOCALES: Lang[] = ["pt", "en", "es"]
 export const INTL_LOCALES = ["en", "es"] as const
